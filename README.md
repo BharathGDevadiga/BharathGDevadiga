@@ -46,9 +46,8 @@
   <img src="./sec-learning.svg?v=1" alt="03 VLSI Learning and Certifications" width="100%" />
 </p>
 
-- **Workshop Flow — [RTL-GDS-FLOW](https://github.com/BharathGDevadiga/RTL-GDS-FLOW)** *(Anmaya Technologies & SMVITM, Nov 2025)*: Hands-on open-source ASIC RTL-to-GDSII workshop covering UART simulation and layout inspection (`Icarus Verilog`, `Yosys`, `KLayout`) plus CMOS inverter schematic and layout (`Xschem`, `Ngspice`, `Magic`).
 - **Fusion Compiler: UPF Fundamentals Jumpstart** — *Synopsys* (Feb 2026)
-- **RTL to GDSII: VLSI using Open-Source Tools** — *Anmaya Technologies & SMVITM* (Nov 2025)
+- **RTL to GDSII: VLSI using Open-Source Tools** — *Anmaya Technologies & SMVITM* (Nov 2025) · [RTL-GDS-FLOW](https://github.com/BharathGDevadiga/RTL-GDS-FLOW): Hands-on workshop covering UART simulation and layout inspection (`Icarus Verilog`, `Yosys`, `KLayout`) plus CMOS inverter schematic and layout (`Xschem`, `Ngspice`, `Magic`).
 - **PLC Programming Workshop** — *NIT Karnataka (Siemens CoE)* (2025)
 - **MATLAB for Image Processing & DSP (5 Months)** — *Dept. of ECE, SMVITM* (2025)
 - **GitHub & Flutter for Application Development** — *IEEE Communications Society* (2025)
