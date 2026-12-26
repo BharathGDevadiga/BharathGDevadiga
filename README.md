@@ -1,5 +1,5 @@
 <p>
-  <img src="./hero-banner.svg?v=1" alt="Bharath G Devadiga - Embedded Systems and FPGA" width="100%" />
+  <img src="./hero-banner.svg?v=2" alt="Bharath G Devadiga - Embedded Systems and FPGA" width="100%" />
 </p>
 
 <p>
@@ -54,10 +54,10 @@
 
 | Area | Skills & Tools |
 |---|---|
-| **Embedded & Microcontrollers** | Embedded C, ESP32, Arduino (AVR), GPIO, ADC, `I2C`, `SPI`, `UART`, `1-Wire`, Bluetooth, Sensor & Motor Interfacing |
+| **Embedded & Microcontrollers** | ESP32, Arduino (AVR), GPIO, ADC, `I2C`, `SPI`, `UART`, `1-Wire`, Bluetooth, Sensor & Motor Interfacing |
 | **FPGA & Circuit Design** | Verilog HDL, Xilinx Artix-7 FPGA, Xilinx Vivado, KiCad (Schematic Design), Icarus Verilog, Yosys, KLayout, Xschem, Ngspice, Magic |
 | **Testing, Control & OS** | Logic Analyzer (PulseView), Oscilloscope, Multimeter, Control Systems, PLC basics (NITK Siemens CoE), MATLAB (DSP & Image Processing), Linux (WSL2), Git |
-| **Other Programming & Web Basics** | Python, C++ (basics), Java (basics), HTML, CSS, Android Studio |
+| **Other Programming & Web Basics** | Python, Embedded C (basics), C (basics), C++ (basics), Java (basics), HTML, CSS, Android Studio |
 
 <br/>
 
