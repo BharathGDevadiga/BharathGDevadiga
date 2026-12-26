@@ -3,15 +3,9 @@
 </p>
 
 <p>
-  <a href="https://bharathgdevadiga.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-bharathgdevadiga.github.io-0284C7?style=flat-square" alt="Portfolio Website" />
-  </a>
-  <a href="mailto:bharathgdudupi05@gmail.com">
-    <img src="https://img.shields.io/badge/Email-bharathgdudupi05%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/bharathgdevadiga">
-    <img src="https://img.shields.io/badge/LinkedIn-bharathgdevadiga-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <a href="https://bharathgdevadiga.github.io"><img src="https://img.shields.io/badge/Portfolio-bharathgdevadiga.github.io-0284C7?style=flat-square" alt="Portfolio Website" /></a>
+  <a href="mailto:bharathgdudupi05@gmail.com"><img src="https://img.shields.io/badge/Email-bharathgdudupi05%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/bharathgdevadiga"><img src="https://img.shields.io/badge/LinkedIn-bharathgdevadiga-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/CISC--2026-Paper%20Accepted-166534?style=flat-square" alt="CISC-2026 Accepted Paper" />
 </p>
 
