@@ -43,7 +43,7 @@
   <line x1="524" y1="64" x2="854" y2="64" stroke="#1E293B" stroke-width="1"/>
 
   <text x="524" y="92" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="12.5" fill="#94A3B8">HDL / Code :</text>
-  <text x="622" y="92" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13" fill="#E2E8F0">Embedded C · Verilog · Python</text>
+  <text x="622" y="92" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13" fill="#E2E8F0">Verilog · Python</text>
 
   <text x="524" y="119" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="12.5" fill="#94A3B8">Hardware   :</text>
   <text x="622" y="119" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13" fill="#E2E8F0">ESP32 · Artix-7 FPGA · Arduino</text>
@@ -52,5 +52,5 @@
   <text x="622" y="146" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13" fill="#E2E8F0">Vivado · KiCad · PulseView · Linux</text>
 
   <text x="524" y="173" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="12.5" fill="#94A3B8">Basics     :</text>
-  <text x="622" y="173" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13" fill="#94A3B8">C++ · Java · HTML · CSS</text>
+  <text x="622" y="173" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" fill="#94A3B8">Embedded C · C · C++ · Java · HTML · CSS</text>
 </svg>
