@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44" role="img" aria-label="01 Major Project SolarPulse">
+  <rect x="0.75" y="0.75" width="898.5" height="42.5" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="14" y="10" width="4" height="24" rx="2" fill="#38BDF8"/>
+  <text x="30" y="27" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#38BDF8">01 //</text>
+  <text x="80" y="27" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Major Project — SolarPulse</text>
+  <path d="M 760 22 L 840 22 L 854 14 L 882 14" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+  <circle cx="882" cy="14" r="3" fill="#38BDF8"/>
+</svg>

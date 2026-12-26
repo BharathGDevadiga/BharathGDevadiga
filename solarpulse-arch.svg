@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="900" height="184" role="img" aria-label="SolarPulse Hardware System Block Diagram">
+  <defs>
+    <pattern id="sp-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#142033" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="184" rx="12" fill="#0B1221" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="182" rx="11" fill="url(#sp-grid)" opacity="0.75"/>
+
+  <text x="24" y="28" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.1">SYSTEM ARCHITECTURE  //  SOLARPULSE</text>
+  <text x="876" y="28" text-anchor="end" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#4ADE80">99% POWER RESTORED IN SAND TESTS  ·  CISC-2026 PAPER</text>
+
+  <!-- Connectors -->
+  <g stroke="#38BDF8" stroke-width="2" fill="none">
+    <line x1="210" y1="103" x2="240" y2="103"/>
+    <polygon points="242,103 234,99 234,107" fill="#38BDF8" stroke="none"/>
+
+    <path d="M 462 103 L 488 103 L 488 72 L 512 72"/>
+    <polygon points="514,72 506,68 506,76" fill="#38BDF8" stroke="none"/>
+
+    <path d="M 488 103 L 488 134 L 512 134"/>
+    <polygon points="514,134 506,130 506,138" fill="#38BDF8" stroke="none"/>
+  </g>
+
+  <!-- Block 1: Panel & Sensors -->
+  <rect x="24" y="48" width="186" height="110" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+  <text x="38" y="72" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#38BDF8">01  PANEL SENSORS</text>
+  <text x="38" y="96" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">I2C · 1-Wire · Analog</text>
+  <text x="38" y="118" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" fill="#94A3B8">Panel output, water level</text>
+  <text x="38" y="136" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" fill="#94A3B8">and temperature sensing</text>
+
+  <!-- Block 2: ESP32 Controller -->
+  <rect x="242" y="48" width="220" height="110" rx="8" fill="#111C33" stroke="#0284C7" stroke-width="1.8"/>
+  <text x="256" y="72" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#38BDF8">02  ESP32 + KiCad ZERO PCB</text>
+  <text x="256" y="96" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">Embedded C Controller</text>
+  <text x="256" y="118" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" fill="#CBD5E1">Safety cutoffs: low water,</text>
+  <text x="256" y="136" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" fill="#CBD5E1">low battery &amp; overheating</text>
+
+  <!-- Block 3: Actuation -->
+  <rect x="514" y="44" width="362" height="54" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+  <text x="530" y="66" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#38BDF8">03  ACTUATION STAGE</text>
+  <text x="530" y="85" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" fill="#E2E8F0">Wiper motor &amp; water pump drive with fault safety cutoffs</text>
+
+  <!-- Block 4: Alerts & App -->
+  <rect x="514" y="108" width="362" height="54" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+  <text x="530" y="130" font-family="ui-monospace, Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#38BDF8">04  MONITORING &amp; ALERTS</text>
+  <text x="530" y="149" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="12" fill="#E2E8F0">Python dust alert (&gt;30% drop) · Android (Firebase &amp; BT)</text>
+</svg>
